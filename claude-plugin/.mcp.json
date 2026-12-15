@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "soma": {
+      "type": "http",
+      "url": "https://mcp.somaai.earth/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.soma_api_key}"
+      }
+    }
+  }
+}

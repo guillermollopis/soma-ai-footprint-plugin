@@ -1,0 +1,15 @@
+{
+  "name": "soma-ai",
+  "description": "SOMA AI plugins for sustainability consultants",
+  "owner": {
+    "name": "SOMA AI",
+    "email": "guillermollopis@somaai.earth"
+  },
+  "plugins": [
+    {
+      "name": "soma-ai-footprint",
+      "source": "./claude-plugin",
+      "description": "Estimate the energy, carbon and water of a client's AI use and draft the client report section."
+    }
+  ]
+}

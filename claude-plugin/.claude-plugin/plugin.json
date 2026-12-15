@@ -1,0 +1,27 @@
+{
+  "name": "soma-ai-footprint",
+  "displayName": "SOMA AI Footprint",
+  "version": "0.1.0",
+  "description": "Estimate the energy, carbon and water of a client's AI use, with low, central and high ranges, and draft the client report section. Built on SOMA's peer-reviewed method (Sustainable Production and Consumption, 2026).",
+  "author": {
+    "name": "SOMA AI",
+    "email": "guillermollopis@somaai.earth",
+    "url": "https://somaai.earth"
+  },
+  "homepage": "https://somaai.earth/consultants",
+  "license": "MIT",
+  "keywords": ["sustainability", "esg", "csrd", "ghg-protocol", "scope-3", "ai-footprint", "consultants"],
+  "icon": "./icon.svg",
+  "documentationUrl": "https://somaai.earth/consultants",
+  "supportUrl": "https://somaai.earth/consultants/support",
+  "privacyPolicyUrl": "https://somaai.earth/privacy",
+  "termsOfServiceUrl": "https://somaai.earth/terms",
+  "userConfig": {
+    "soma_api_key": {
+      "type": "string",
+      "title": "SOMA API key",
+      "description": "Your SOMA consultant key (starts with sk_soma_).",
+      "sensitive": true
+    }
+  }
+}
